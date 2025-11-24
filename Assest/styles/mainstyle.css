@@ -1,0 +1,340 @@
+
+body {
+    margin: 0;
+    background: #ffe6f2;
+    text-align: center;
+    font-family: Poppins-Black;
+    color: #555555;
+    overflow-x: hidden;
+    
+}
+@font-face {
+    font-family:Poppins-Black ;
+    src: url(../Font/Poppins-Black.ttf);
+}
+@font-face {
+    font-family:Poppins-Medium ;
+    src: url(../Font/Poppins-Medium.ttf);
+}
+@font-face {
+    font-family:Poppins-SemiBold ;
+    src: url(../Font/Poppins-Light.ttf);
+}
+
+
+/* هدر */
+.header {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    font-size: 20px;
+}
+.profile-nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-pic {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 85%;
+    margin: auto;
+    z-index: 5;
+}
+.logo {
+    color: #ff5cae;
+    text-align: left;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    
+}
+
+nav ul li a {
+    color: #575757;
+    text-decoration: none;
+    transition: 1s;
+    
+}
+
+nav ul li a:hover {
+    color: #ff4f9a;
+}
+
+
+
+
+/*مربع ها*/
+.animation-box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 700px;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none
+  
+}
+
+.square {
+
+  position: absolute;
+  top: -60px;
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  background-color: rgba(255,255,255,0.3);
+  backdrop-filter: blur(5px);
+  animation: fallDown 4s linear infinite;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  opacity: 1;
+}
+
+
+.sq1 { left: 10%; background-color: rgba(255,79,129,0.5); animation-delay: 0s; }
+.sq2 { left: 30%; background-color: rgba(255,179,71,0.5); animation-delay: 1.2s; }
+.sq3 { left: 50%; background-color: rgba(79,172,254,0.5); animation-delay: 0.6s; }
+.sq4 { left: 70%; background-color: rgba(67,233,123,0.5); animation-delay: 1.s; }
+.sq5 { left: 90%; background-color: rgba(249,212,35,0.5); animation-delay: 0.5s; }
+
+
+@keyframes fallDown {
+  0% {
+    transform: translateY(100);
+    opacity: 0;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(700px);
+    opacity: 0;
+  }
+}
+
+
+
+
+
+
+
+/* بخش معرفی بالا */
+.hero {
+    margin-top: 60px;
+    padding: 40px 0;
+    position: relative;
+    z-index: 5;
+}
+a{
+    text-decoration: none;
+}
+.hero h1 {
+    font-size: 55px;
+    color: #333;
+}
+
+.hero span {
+    color: #ff3499;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 30px;
+    color: #555;
+    animation: wellcome 5s infinite;
+}
+
+@keyframes wellcome {
+0% {
+    transform: translateX(-10%) translateY(0%);
+    opacity: 0;
+  }
+  50%{
+    transform: translateX(0%) translateY(0%); 
+    opacity: 1;
+
+  }
+  100% {
+    transform: translateX(10%) translateY(0px);
+    opacity: 0;
+  }   
+}
+
+h1{
+    animation: header_h1 5s forwards;
+}
+@keyframes header_h1 {
+0% {
+    transform: translateX(0%) translateY(0%); 
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0%) translateY(0px); 
+    opacity: 1;
+  }   
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ff5cae;
+    color: white;
+    font-family:Poppins-Medium ;
+    z-index: 10;
+    transition: 1s;
+
+    
+}
+
+.btn:hover{
+    background-color: #555;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+/* بخشی از پروژه‌ها */
+.project-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    font-size: 20px;
+}
+.project p{
+    font-family: Poppins-SemiBold;
+    color: white;
+}
+.project h3{
+    color: white;
+}
+.project {
+    background: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(255, 100, 180, 0.25);
+    transition: 0.3s;
+    height: 150px;
+}
+
+.project:hover {
+    transform: scale(1.1);
+}
+.projects{
+    padding: 10px 0px  30px;
+    
+}
+
+#project_jump{
+    background-image: url(../img/unity_project/unity_project.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+#project_figma{
+    background-image: url(../img/figma_project/figma_project.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+#project_royal{
+    background-image: url(../img/royal_project/royal_project.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+
+
+/*درباره من */
+.box_about{
+    width: 500px;
+    padding: 50px;
+}
+.about p{
+    font-family: Poppins-SemiBold;
+}
+.about{
+    background-color: rgba(250, 169, 224, 0.262);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.about, .skills, .project,.contact {
+    padding: 60px 20px;
+}
+
+
+
+
+
+
+/*  مهارت */
+.skill-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(255, 100, 180, 0.2);
+    transition: 0.5s;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    background-color: #333;
+    color: #ff3499;
+    border-radius: 5px;
+    
+}
+
+
+.hr{
+    width: 900px;
+    border: 2px #333 dashed;
+}
+
+
+/* تماس */
+.contact p {
+    font-size: 18px;
+}
+.box_content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.child_content{
+    padding: 0px 50px;
+}
+.contact h2{
+    color: #ff3499;
+}

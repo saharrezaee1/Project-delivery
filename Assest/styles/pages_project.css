@@ -1,0 +1,188 @@
+body {
+    margin: 0;
+    background: #ffe6f2;
+    text-align: center;
+    font-family: Poppins-Black;
+    color: #555555;
+    overflow-x: hidden;
+    font-family: Poppins-Black;
+}
+@font-face {
+    font-family:Poppins-Black ;
+    src: url(../Font/Poppins-Black.ttf);
+}
+
+@font-face {
+    font-family:Poppins-SemiBold ;
+    src: url(../Font/Poppins-SemiBold.ttf);
+}
+
+
+
+
+
+
+
+/* هدر */
+.header {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    font-size: 20px;
+}
+.profile-nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-pic {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff; 
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 85%;
+    margin: auto;
+    z-index: 5;
+}
+.logo {
+    color: #ff5cae;
+    text-align: left;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    
+}
+
+nav ul li a {
+    color: #575757;
+    text-decoration: none;
+    transition: 1s;
+    
+}
+
+nav ul li a:hover {
+    color: #ff4f9a;
+}
+
+
+
+
+
+.hr{
+    width: 1000px;
+    border: 2px #333 dashed;
+}
+h1{
+    margin: 50px;
+    color: #545454;
+
+}
+
+
+
+.project-grid {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    font-size: 20px;
+    margin: 60px 0px;
+    
+}
+.project {
+    background: white;
+    width: 350px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(255, 100, 180, 0.25);
+    transition: 0.3s;
+    height: 200px;
+}
+
+.project:hover {
+    transform: scale(1.1);
+}
+
+.project p{
+    font-family: Poppins-SemiBold;
+    color: white;
+}
+.project h3{
+    color: white;
+}
+
+#project_jump{
+    background-image: url(../img/unity_project/unity_project.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+#project_figma{
+    background-image: url(../img/figma_project/figma_project.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+#project_royal{
+    background-image: url(../img/royal_project/royal_project.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+#project_java{
+    background-image: url(../img/java_project/java_project.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+#project_photoshap{
+    background-image: url(../img/photoshop_project/photoshop_project.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+
+
+
+.more{
+    background-color: rgba(250, 169, 224, 0.262);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+
+}
+.more p{
+    font-family: Poppins-SemiBold;
+    font-size: 30 px; 
+    animation: more 2s infinite;
+}
+@keyframes more 
+{
+    0%{
+        transform: scale(1);
+    }
+        50%{
+        transform: scale(1.2);
+    }
+    100%{
+        transform: scale(1);
+    }
+    
+}
+a{
+    text-decoration: none;
+}
+
+
+
+
